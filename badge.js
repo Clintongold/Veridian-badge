@@ -11,7 +11,7 @@
  */
 (function () {
   // ---- THE ONLY LINE YOU'LL EVER NEED TO EDIT -------------------
-  var HOMEPAGE_URL = "https://veridiansystems.netlify.app";
+  var HOMEPAGE_URL = "https://virexonsphere.netlify.app";
   // -----------------------------------------------------------------
 
   var LABEL = "Built &amp; maintained by";
