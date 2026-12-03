@@ -1,5 +1,5 @@
 /**
- * Veridian Systems — "Built & maintained by" footer badge
+ * Virexon Sphere — "Built & maintained by" footer badge
  * ---------------------------------------------------------
  * Host this ONE file somewhere stable (see notes below), then drop
  * the two-line snippet at the bottom of this file into any page's
@@ -15,7 +15,7 @@
   // -----------------------------------------------------------------
 
   var LABEL = "Built &amp; maintained by";
-  var NAME = "Veridian Systems";
+  var NAME = "Virexon Sphere";
 
   var el = document.createElement("div");
   el.setAttribute("data-veridian-badge", "");
@@ -46,7 +46,7 @@
  * before </body> in the cooperative dashboard, the photographer
  * site, or any future client site:
  *
- *   <script src="https://veridian-systems.vercel.app/badge.js"></script>
+ *   <script src="https://clintongold.github.io/Veridian-badge/veridian-badge.js"></script>
  *
  * That's the whole integration. No per-page editing, ever again.
  */
